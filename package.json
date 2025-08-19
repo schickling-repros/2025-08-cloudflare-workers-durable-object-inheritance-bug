@@ -1,0 +1,25 @@
+{
+  "name": "cloudflare-workers-durable-object-inheritance-bug-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction of DurableObject inheritance type compatibility issue",
+  "main": "reproduction.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "reproduce": "tsc --noEmit reproduction.ts",
+    "test": "npm run reproduce"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "typescript",
+    "bug",
+    "durable-object",
+    "inheritance"
+  ],
+  "dependencies": {
+    "@cloudflare/workers-types": "4.20250807.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
